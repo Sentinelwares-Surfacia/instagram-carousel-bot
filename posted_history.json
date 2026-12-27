@@ -70,7 +70,8 @@
     "Tophant MopMonk AI security model update",
     "Understanding Command Injection Vulnerabilities",
     "Autonomous AI Engineering for Security Validation",
-    "PaperCut NG MF Software Vulnerabilities"
+    "PaperCut NG MF Software Vulnerabilities",
+    "Pros and Cons of Static Application Security Testing"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -87,7 +88,7 @@
     "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   ],
-  "category_index": 5,
+  "category_index": 6,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -132,7 +133,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ae474281c1ab1e7bc2f6790",
       "6ae5bda9ceb491e585ece74a",
       "6ae71b3af0984eef335e2938",
       "6ae87a6d6c56e41b9951a985",
@@ -181,10 +181,10 @@
       "6b2bab31bb9e79a598eba32a",
       "6b2cfceffbf01ead730a2bc3",
       "6b2e50a01190b2fe848e8aa5",
-      "6b2f9afb9150bd720aa3f765"
+      "6b2f9afb9150bd720aa3f765",
+      "6b30ee5dcd21efd26282f38b"
     ],
     "instagram_stories": [
-      "6ae4742914812ff59675441f",
       "6ae5bdaaa1145743499acbcd",
       "6ae71b3b37c1acd2a0fce9a8",
       "6ae87a6d6ee21de95779c5d1",
@@ -233,7 +233,8 @@
       "6b2bab32d2c51bc3825e8107",
       "6b2cfcefcf4001168b7150ec",
       "6b2e50a03b7750b7ea8527de",
-      "6b2f9afc2b0a871074370d5a"
+      "6b2f9afc2b0a871074370d5a",
+      "6b30ee5d7ef1858d850cd0f9"
     ]
   }
 }
