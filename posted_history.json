@@ -73,7 +73,8 @@
     "PaperCut NG MF Software Vulnerabilities",
     "Pros and Cons of Static Application Security Testing",
     "Understanding Server Side Request Forgery",
-    "Attack Surface Management and Exposure Risks"
+    "Attack Surface Management and Exposure Risks",
+    "Environment Variable Security Best Practices"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -90,7 +91,7 @@
     "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   ],
-  "category_index": 8,
+  "category_index": 0,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -135,7 +136,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6ae87a6d6c56e41b9951a985",
       "6ae9c6bce9a91b5943cd855e",
       "6aeb1bd5dabf2501c091a93b",
       "6aec6c7d507ac1b75df6dbf7",
@@ -184,10 +184,10 @@
       "6b2f9afb9150bd720aa3f765",
       "6b30ee5dcd21efd26282f38b",
       "6b3259aa0ccd8b28dfbac5ba",
-      "6b339fe8fca14a42e2e6d6e4"
+      "6b339fe8fca14a42e2e6d6e4",
+      "6b34eb05efeef029ca0181f5"
     ],
     "instagram_stories": [
-      "6ae87a6d6ee21de95779c5d1",
       "6ae9c6bc47205d2c399602e0",
       "6aeb1bd5400b4e9be06bf828",
       "6aec6c7ee5718a454c3dfb0b",
@@ -236,7 +236,8 @@
       "6b2f9afc2b0a871074370d5a",
       "6b30ee5d7ef1858d850cd0f9",
       "6b3259ab2947d604205f4ea9",
-      "6b339fe8915474806abded21"
+      "6b339fe8915474806abded21",
+      "6b34eb0698eccc947caacdf2"
     ]
   }
 }
