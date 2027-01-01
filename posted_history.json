@@ -75,7 +75,8 @@
     "Understanding Server Side Request Forgery",
     "Attack Surface Management and Exposure Risks",
     "Environment Variable Security Best Practices",
-    "Learning SQL Injection Prevention"
+    "Learning SQL Injection Prevention",
+    "Autonomous Pentesting Trends"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -90,9 +91,10 @@
     "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
     "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
     "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -137,7 +139,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6aeb1bd5dabf2501c091a93b",
       "6aec6c7d507ac1b75df6dbf7",
       "6aedbd8a05414bc10aeb9bc0",
       "6aef0274d6bbae6fa17eecd9",
@@ -186,10 +187,10 @@
       "6b3259aa0ccd8b28dfbac5ba",
       "6b339fe8fca14a42e2e6d6e4",
       "6b34eb05efeef029ca0181f5",
-      "6b36418b0ddb17bb3e64b236"
+      "6b36418b0ddb17bb3e64b236",
+      "6b3796134ded4d9c91ea7dd7"
     ],
     "instagram_stories": [
-      "6aeb1bd5400b4e9be06bf828",
       "6aec6c7ee5718a454c3dfb0b",
       "6aedbd8a36c33a1336268ca6",
       "6aef0275229bf05daf43c2e4",
@@ -238,7 +239,8 @@
       "6b3259ab2947d604205f4ea9",
       "6b339fe8915474806abded21",
       "6b34eb0698eccc947caacdf2",
-      "6b36418cbb0f54f22dd59658"
+      "6b36418cbb0f54f22dd59658",
+      "6b37961457624d7ef7b6e850"
     ]
   }
 }
