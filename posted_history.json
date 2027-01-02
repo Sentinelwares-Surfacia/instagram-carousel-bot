@@ -76,7 +76,8 @@
     "Attack Surface Management and Exposure Risks",
     "Environment Variable Security Best Practices",
     "Learning SQL Injection Prevention",
-    "Autonomous Pentesting Trends"
+    "Autonomous Pentesting Trends",
+    "Understanding Insecure Deserialization Vulnerabilities"
   ],
   "links": [
     "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
@@ -94,7 +95,7 @@
     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
   ],
-  "category_index": 2,
+  "category_index": 3,
   "recent_backgrounds": [
     "lock-network.jpg",
     "datacenter.jpg",
@@ -139,7 +140,6 @@
   ],
   "bot_posts": {
     "instagram": [
-      "6aec6c7d507ac1b75df6dbf7",
       "6aedbd8a05414bc10aeb9bc0",
       "6aef0274d6bbae6fa17eecd9",
       "6af055dc51492b796e31a2d3",
@@ -188,10 +188,10 @@
       "6b339fe8fca14a42e2e6d6e4",
       "6b34eb05efeef029ca0181f5",
       "6b36418b0ddb17bb3e64b236",
-      "6b3796134ded4d9c91ea7dd7"
+      "6b3796134ded4d9c91ea7dd7",
+      "6b38d90e5491fab350ab5d9c"
     ],
     "instagram_stories": [
-      "6aec6c7ee5718a454c3dfb0b",
       "6aedbd8a36c33a1336268ca6",
       "6aef0275229bf05daf43c2e4",
       "6af055dd9214322f684a1614",
@@ -240,7 +240,8 @@
       "6b339fe8915474806abded21",
       "6b34eb0698eccc947caacdf2",
       "6b36418cbb0f54f22dd59658",
-      "6b37961457624d7ef7b6e850"
+      "6b37961457624d7ef7b6e850",
+      "6b38d90f392b2fb2d33a2b05"
     ]
   }
 }
